@@ -1,6 +1,25 @@
+# Next.js build artifacts
+.next/
+out/
+build/
+dist/
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
 # Large executable files / installers
 *.exe
 Antigravity-x64.exe
+
+# Local environment files
+.env*.local
+.env
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
 
 # OS generated files
 Thumbs.db
